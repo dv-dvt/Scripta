@@ -53,6 +53,7 @@ final class TranslationService: ObservableObject {
         ("pt-BR", "Portuguese (Brazil)"),
         ("it", "Italian"),
         ("ru", "Russian"),
+        ("nl", "Dutch"),
         ("ar", "Arabic"),
     ]
 

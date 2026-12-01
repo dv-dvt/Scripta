@@ -14,6 +14,7 @@ public enum MeetingLanguage {
         ("pt-BR", "Português"),
         ("it-IT", "Italiano"),
         ("ru-RU", "Русский"),
+        ("nl-NL", "Nederlands"),
     ]
 
     public static func displayName(for recognitionLanguage: String) -> String {
@@ -62,6 +63,8 @@ public enum MeetingLanguage {
             return "Italian"
         case "ru-RU":
             return "Russian"
+        case "nl-NL":
+            return "Dutch"
         default:
             return displayName(for: recognitionLanguage)
         }

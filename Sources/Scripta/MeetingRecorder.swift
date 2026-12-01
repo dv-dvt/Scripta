@@ -80,6 +80,7 @@ final class MeetingRecorder: NSObject, ObservableObject {
         ("pt-BR", "Português"),
         ("it-IT", "Italiano"),
         ("ru-RU", "Русский"),
+        ("nl-NL", "Nederlands"),
     ]
 
     private let audioEngine = AVAudioEngine()
