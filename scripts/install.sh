@@ -282,7 +282,7 @@ fi
 
 # ── Whisper model (mic transcription) ─────────────────────────────────
 WHISPER_MODEL_DIR="$HOME/Library/Application Support/Scripta/models"
-WHISPER_MODEL="ggml-base.bin"
+WHISPER_MODEL="ggml-small.bin"
 WHISPER_MODEL_PATH="$WHISPER_MODEL_DIR/$WHISPER_MODEL"
 WHISPER_MODEL_URL="https://huggingface.co/ggerganov/whisper.cpp/resolve/main/$WHISPER_MODEL"
 

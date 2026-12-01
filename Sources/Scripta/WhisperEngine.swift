@@ -24,7 +24,7 @@ final class WhisperEngine {
     var onTranscript: ((String) -> Void)?
     var language: String = "en"
 
-    static let defaultModelName = "ggml-base.bin"
+    static let defaultModelName = "ggml-small.bin"
 
     static var modelDirectory: URL {
         let appSupport = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask).first!

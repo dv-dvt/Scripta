@@ -863,7 +863,7 @@ struct ContentView: View {
                     Text("Whisper speech model required")
                         .font(.system(size: 13, weight: .semibold))
                         .foregroundStyle(Theme.textPrimary)
-                    Text("Download ggml-base.bin (~142 MB) for local mic transcription via whisper.cpp.")
+                    Text("Download ggml-small.bin (~466 MB) for local mic transcription via whisper.cpp.")
                         .font(.system(size: 11))
                         .foregroundStyle(Theme.textSecondary)
                 case .downloading:

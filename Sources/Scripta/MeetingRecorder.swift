@@ -185,7 +185,7 @@ final class MeetingRecorder: NSObject, ObservableObject {
         if !whisperEngine.isLoaded {
             if !whisperEngine.loadModel() {
                 state = .idle
-                statusMessage = "Whisper model not found. Run the install script or download ggml-base.bin to ~/Library/Application Support/Scripta/models/"
+                statusMessage = "Whisper model not found. Run the install script or download ggml-small.bin to ~/Library/Application Support/Scripta/models/"
                 lastError = "Whisper model missing"
                 mplog("startRecording: whisper model not found")
                 return

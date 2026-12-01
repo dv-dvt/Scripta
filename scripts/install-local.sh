@@ -329,7 +329,7 @@ print_permission_notes() {
 
 setup_whisper_model() {
     local whisper_model_dir="$HOME/Library/Application Support/Scripta/models"
-    local whisper_model="ggml-base.bin"
+    local whisper_model="ggml-small.bin"
     local whisper_model_path="$whisper_model_dir/$whisper_model"
     local whisper_model_url="https://huggingface.co/ggerganov/whisper.cpp/resolve/main/$whisper_model"
 
